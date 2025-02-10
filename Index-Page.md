@@ -75,3 +75,49 @@ Eulerian Circuit3
 Radix Sort3
 Rejection Sampling2
 Biconnected Component1
+
+
+
+
+# Java Preparation Strategy
+1. Java Basics
+2. Java OOPS
+3. Java Collections
+4. Java New Features
+5. Java Exception handling
+6. JDBC
+
+
+
+
+# Spring Preparation Strategy
+1. Spring Core
+2. Spring MVC
+3. Spring Hibernate 
+4. 
+
+
+
+
+
+
+
+# Spring-Boot Preparation Strategy
+1. Spring boot Introduction
+2. 
+
+
+
+
+# Database Preparation Strategy
+
+
+
+
+
+
+
+# OS Preparation Strategy
+
+
+# Design Pattern Preparation Strategy
