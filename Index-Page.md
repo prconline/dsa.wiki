@@ -80,7 +80,7 @@ Biconnected Component1
 
 
 # Java Preparation Strategy
-1. Java Basics
+1. [Java Basics](https://javatpoint.com/)
 2. Java OOPS
 3. Java Collections
 4. Java New Features
