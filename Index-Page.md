@@ -1,9 +1,13 @@
 # DSA Preparation Strategy
 
 Array 1836
+
 String 761
+
 Hash Table 667
+
 Dynamic Programming 564
+
 Math 558
 Sorting 436
 Greedy 399
